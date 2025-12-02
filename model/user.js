@@ -6,8 +6,8 @@ const bookingSchmema = new mongoose.Schema(
         service: String,
         barber: String,
         name: String,
-        paymentMode: String,
-        phoneNumber: String,
+        payment: String,
+        phone: String,
         address: String,
         createdAt: {type:Date, default:Date.now}
     }, 
